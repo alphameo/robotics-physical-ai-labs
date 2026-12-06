@@ -6,4 +6,4 @@
 	url = https://github.com/alphameo/robotics-physical-ai-practice-3
 [submodule "ap-physicalai-4"]
 	path = ap-physicalai-4
-	url = git@github.com:alphameo/robotics-physical-ai-practice-4.git
+	url = https://github.com/alphameo/robotics-physical-ai-practice-4
