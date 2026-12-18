@@ -4,6 +4,8 @@
 
 ## Компоненты Physical AI
 
+Файлы датасетов и обученных моделей: <https://disk.yandex.ru/client/disk/Physical%20AI/Att3-pr3>
+
 ### Демонстрационный эпизод и структура данных
 
 ```bash
