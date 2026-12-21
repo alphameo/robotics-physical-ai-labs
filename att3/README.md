@@ -6,11 +6,17 @@
 
 Файлы датасетов и обученных моделей: <https://disk.yandex.ru/client/disk/Physical%20AI/Att3-pr3>
 
+Форк practice-3 с измененнымии по заданию файлами: <https://github.com/alphameo/robotics-physical-ai-practice-3/tree/e9e2ac17baf63b1f13f61e96b322791218d016e0>
+
 ### Демонстрационный эпизод и структура данных
 
 ```bash
 python3 teleop.py --demo
 ```
+
+[`collect_data.py`](https://github.com/alphameo/robotics-physical-ai-practice-3/blob/e9e2ac17baf63b1f13f61e96b322791218d016e0/collect_data.py)
+
+[`visualize_episode.py`](https://github.com/alphameo/robotics-physical-ai-practice-3/blob/e9e2ac17baf63b1f13f61e96b322791218d016e0/visualize_episode.py)
 
 ```bash
 python3 visualize_epizode.py
@@ -29,6 +35,8 @@ Step  20: action = [ 0.19  0.84  0.06  1.   -0.09 -1.    0.16 -1.  ]
 
 ### Автоматический сбор видео/action-датасета
 
+[`check_test5_stats.py`](https://github.com/alphameo/robotics-physical-ai-practice-3/blob/e9e2ac17baf63b1f13f61e96b322791218d016e0/scripts/check_test5_stats.py)
+
 #### Таблица сбора
 
 | Датасет     | Seed | Целевое количество | Фактическое количество<br>`dataset.meta.total_episodes` | Статус совпадения    |
@@ -38,6 +46,8 @@ Step  20: action = [ 0.19  0.84  0.06  1.   -0.09 -1.    0.16 -1.  ]
 | `train_10k` | 43   | 10000              | 10000                                                   | [x] (готовый)        |
 
 ### Обучение BC-модели и треккинг результата
+
+[`train_bc.py`](https://github.com/alphameo/robotics-physical-ai-practice-3/blob/e9e2ac17baf63b1f13f61e96b322791218d016e0/inference.py)
 
 #### Сводная таблица результатов
 
@@ -56,6 +66,8 @@ Step  20: action = [ 0.19  0.84  0.06  1.   -0.09 -1.    0.16 -1.  ]
 ![](./img/train_loss.png)
 
 ### Rollout-оценка BC-моделей и сводная таблица результатов
+
+[`inference.py`](https://github.com/alphameo/robotics-physical-ai-practice-3/blob/e9e2ac17baf63b1f13f61e96b322791218d016e0/inference.py)
 
 | Модель    | Вход                 | Объем данных   | Лучший eval loss | Финальный eval loss | SR (50 ep) | Самая частая ошибка     |
 | --------- | -------------------- | -------------- | ---------------- | ------------------- | ---------- | ----------------------- |
