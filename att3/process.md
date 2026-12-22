@@ -114,7 +114,8 @@ pytest tests/test_lerobot_writer.py
 
 #### Тестовый сбор пяти эпизодов и проверка через API LeRobot
 
-```python3 collect_data.py \
+```bash
+python3 collect_data.py \
   --checkpoint checkpoints/rl_expert.pt \
   --num_episodes 5 \
   --save_dir dataset/test_5 \
@@ -210,3 +211,22 @@ python3 inference.py --checkpoint logs/bc_10k/checkpoints/best.pt --model bc --e
 ```bash
 python3 inference.py --checkpoint checkpoints/rl_expert.pt --model rl --episodes 50 --seed 999
 ```
+
+## Проблемы, тестирование и масштабирование Physical AI
+
+### baseline
+
+```bash
+python3 inference.py --checkpoint checkpoints/bc_10k_best.pt \
+    --model bc --episodes 50 --seed 999
+```
+
+| Параметр                             | Baseline (image-only) |
+| ------------------------------------ | --------------------- |
+| Состав наблюдений                    | изображение 84×84×3   |
+| Объём train-данных                   | 10 000 эпизодов       |
+| Эпохи / batch / lr                   | 100 / 64 / 1e-4       |
+| Финальный eval loss                  |                       |
+| Лучший eval loss (best.pt)           |                       |
+| SR (50 эпизодов, seed 999            | / 50                  |
+| Характер поведения / типичные ошибки |                       |
