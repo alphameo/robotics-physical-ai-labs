@@ -144,6 +144,28 @@ print(sample["action"].shape)
 python3 scripts/check_test5_stats.py
 ```
 
+#### Сбор датасетов
+
+```bash
+python3 collect_data.py \
+  --checkpoint checkpoints/rl_expert.pt \
+  --num_episodes 1000 \
+  --save_dir dataset/train_1k \
+  --seed 42 \
+  --format lerobot \
+  --only_success
+```
+
+```bash
+python3 collect_data.py \
+  --checkpoint checkpoints/rl_expert.pt \
+  --num_episodes 200 \
+  --save_dir dataset/eval \
+  --seed 100 \
+  --format lerobot \
+  --only_success
+```
+
 ### Обучение BC-модели и треккинг результата
 
 ```python
