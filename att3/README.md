@@ -4,7 +4,7 @@
 
 ## Компоненты Physical AI
 
-Файлы датасетов и обученных моделей: <https://disk.yandex.ru/client/disk/Physical%20AI/Att3-pr3>
+Файлы датасетов и обученных моделей: <https://disk.yandex.ru/d/-cQp9nOxYfBhTQ>
 
 Форк practice-3 с измененнымии по заданию файлами: <https://github.com/alphameo/robotics-physical-ai-practice-3/tree/e9e2ac17baf63b1f13f61e96b322791218d016e0>
 
